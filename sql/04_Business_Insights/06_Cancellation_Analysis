@@ -1,0 +1,67 @@
+# Cancellation Analysis Insights
+
+---
+
+## 1. Cancellation Reasons
+
+### Finding
+**Weather** was the leading cause of flight cancellations, accounting for the largest share of cancelled flights.
+
+### Business Impact
+Understanding the primary cause of cancellations helps identify the biggest operational risks affecting network reliability.
+
+### Recommendation
+Improve weather forecast systems and prepare in advance for sudden changes in weather.
+
+---
+
+## 2. Airlines with Highest Cancellation Rate
+
+### Finding
+**Alaska Airlines Inc.** recorded the highest flight cancellation rate among all airlines.
+
+### Business Impact
+Higher cancellation rates negatively impact customer satisfaction, operational efficiency, and airline reputation.
+
+### Recommendation
+Review scheduling practices and operational challenges to reduce avoidable cancellations.
+
+---
+
+## 3. Origin Airports with Highest Cancellation Rate
+
+### Finding
+**Adak airport** experienced the highest percentage of cancelled departures.
+
+### Business Impact
+Frequent cancellations at specific airports may indicate recurring operational or environmental challenges.
+
+### Recommendation
+Investigate airport-specific constraints and strengthen contingency planning during disruption periods.
+
+---
+
+## 4. Cancellation Rate by Day of Week
+
+### Finding
+**Monday** recorded the highest cancellation rate compared to other days of the week.
+
+### Business Impact
+Identifying high-risk days enables better resource planning and disruption management.
+
+### Recommendation
+Increase operational preparedness and staffing on days with historically higher cancellation rates.
+
+---
+
+
+## 5. Cancellation Rate by Departure Hour
+
+### Finding
+Flights scheduled between 1 A.M. to 2 A.M. experienced the highest cancellation rate.
+
+### Business Impact
+Certain departure windows are more vulnerable to operational disruptions, increasing the likelihood of cancellations.
+
+### Recommendation
+Review scheduling patterns and allocate additional operational resources during high-risk departure periods.
