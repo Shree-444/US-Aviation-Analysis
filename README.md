@@ -146,7 +146,7 @@ Includes:
 
 ### Screenshot
 
-![Executive Summary](dashboard_images\01_Executive_Summary.png)
+![Executive Summary](dashboard_images/01_Executive_Summary.png)
 
 ---
 
@@ -162,7 +162,7 @@ Compares airlines using:
 
 ### Screenshot
 
-![Airline Analysis](dashboard_images\02_Airline_Analysis.png)
+![Airline Analysis](dashboard_images/02_Airline_Analysis.png)
 
 ---
 
@@ -179,7 +179,7 @@ Includes:
 
 ### Screenshot
 
-![Airport Analysis](dashboard_images\03_Airport_Analysis.png)
+![Airport Analysis](dashboard_images/03_Airport_Analysis.png)
 
 ---
 
@@ -195,7 +195,7 @@ Includes:
 
 ### Screenshot
 
-![Route Analysis](dashboard_images\04_Route_Analysis.png)
+![Route Analysis](dashboard_images/04_Route_Analysis.png)
 
 ---
 
@@ -213,7 +213,7 @@ Includes:
 
 ### Screenshot
 
-![Delay Analysis](dashboard_images\05_Delay_Analysis.png)
+![Delay Analysis](dashboard_images/05_Delay_Analysis.png)
 
 
 ---
